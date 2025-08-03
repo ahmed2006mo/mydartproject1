@@ -1,0 +1,30 @@
+// البيانات الأساسية Primitive types
+// نص String
+print('mohamed');
+
+// المتغيرات variables
+var stringData1 = 'mohamed';
+String stringData2 = 'mohamed';
+String? stringData3 = null;
+
+// الثوابت constant
+const stringData4 = 'mohamed';
+
+// البيانات المركبة Complex types
+// القائمة List
+List<String> listData2 = [
+  'mohamed',
+  'adel',
+];
+
+// الخرائط Map
+print({
+  'name': 'mohamed',
+  'age': 30
+});
+
+Map<String, dynamic> mapData2 = {
+  'name': 'mohamed',
+  'age': 30,
+  'isADMIN': true
+};
