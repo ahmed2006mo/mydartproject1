@@ -1,0 +1,23 @@
+void main() {
+  // نص String
+  print('Ahmed Hesham');
+
+  // رقم صحيح int
+  print(5);
+
+  // رقم عشري double
+  print(5.0);
+
+  // قيمة منطقية bool
+  print(true);
+
+  // قائمة list
+  print(['Ahmed Hesham', 'alaa']);
+
+  print(['Ahmed Hesham', 'alaa'][0]);
+
+  // قاموس map
+  print({'username': 'Ahmed Hesham', 'age': 20});
+
+  print({'username': 'Ahmed Hesham', 'age': 20}['age']);
+}
